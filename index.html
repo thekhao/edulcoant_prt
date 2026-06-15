@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Le monde des edulcorants — tout comprendre en s'amusant</title>
+	<meta name="description" content="Un site interactif et ludique pour tout comprendre sur les edulcorants : types, fonctions, caries, sante et fabrication." />
+	<link rel="stylesheet" href="css/style.css" />
+	<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍬</text></svg>" />
+</head>
+<body>
+
+	<!-- ============ NAVIGATION ============ -->
+	<nav class="nav">
+		<div class="nav__inner">
+			<div class="nav__logo">🍬 Le monde des <span>edulcorants</span></div>
+			<a class="nav__link" href="#fiches">Fiches</a>
+			<a class="nav__link" href="#quiz">Quiz</a>
+			<a class="nav__link" href="#comparateur">Comparateur</a>
+			<a class="nav__link" href="#sante">Caries &amp; sante</a>
+			<a class="nav__link" href="#production">Fabrication</a>
+		</div>
+	</nav>
+
+	<!-- ============ HERO ============ -->
+	<header class="hero">
+		<span class="hero__badge">Sucre ou pas sucre ?</span>
+		<h1>Les edulcorants, enfin expliques simplement</h1>
+		<p>Que sont-ils vraiment ? Donnent-ils des caries ? Sont-ils dangereux ? Comment les fabrique-t-on ? Explore, joue et compare pour tout comprendre.</p>
+		<div class="hero__cta">
+			<a class="btn btn--primary" href="#fiches">Decouvrir les edulcorants</a>
+			<a class="btn btn--ghost" href="#quiz">Tester mes connaissances</a>
+		</div>
+	</header>
+
+	<!-- ============ C'EST QUOI ? ============ -->
+	<section class="section" id="intro">
+		<div class="container">
+			<div class="section__head reveal">
+				<span class="section__eyebrow">On commence par la base</span>
+				<h2>Un edulcorant, c'est quoi&nbsp;?</h2>
+				<p>C'est une substance qui donne un gout sucre aux aliments <strong>en remplacant le sucre</strong>, souvent avec beaucoup moins (voire zero) calorie. On en distingue trois grandes familles.</p>
+			</div>
+			<div class="cards" style="grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));">
+				<article class="card" style="--accent: var(--type-naturel); cursor: default;">
+					<div class="card__emoji">🌿</div>
+					<div class="card__name">Naturels intenses</div>
+					<p class="card__resume">Issus de plantes ou de fruits (stevia, fruit du moine). Tres sucrants, sans calorie.</p>
+				</article>
+				<article class="card" style="--accent: var(--type-polyol); cursor: default;">
+					<div class="card__emoji">🧊</div>
+					<div class="card__name">Polyols</div>
+					<p class="card__resume">Des "sucres-alcools" (xylitol, erythritol). Peu caloriques, doux pour les dents.</p>
+				</article>
+				<article class="card" style="--accent: var(--type-artificiel); cursor: default;">
+					<div class="card__emoji">🧪</div>
+					<div class="card__name">Artificiels (de synthese)</div>
+					<p class="card__resume">Crees en laboratoire (aspartame, sucralose). Ultra-sucrants, en quantite minuscule.</p>
+				</article>
+			</div>
+		</div>
+	</section>
+
+	<!-- ============ FICHES ============ -->
+	<section class="section section--tinted" id="fiches">
+		<div class="container">
+			<div class="section__head reveal">
+				<span class="section__eyebrow">L'encyclopedie</span>
+				<h2>Decouvre les edulcorants</h2>
+				<p>Clique sur une carte pour tout savoir : pouvoir sucrant, calories, effet sur les dents, sante et fabrication.</p>
+			</div>
+			<input class="search" id="search" type="search" placeholder="🔍 Rechercher un edulcorant..." aria-label="Rechercher un edulcorant" />
+			<div class="filters" id="filters" role="group" aria-label="Filtrer par type"></div>
+			<div class="cards" id="cards"></div>
+		</div>
+	</section>
+
+	<!-- ============ QUIZ ============ -->
+	<section class="section" id="quiz">
+		<div class="container">
+			<div class="section__head reveal">
+				<span class="section__eyebrow">A toi de jouer</span>
+				<h2>Teste tes connaissances</h2>
+				<p>Vrai ou faux&nbsp;? Reponds aux questions et decouvre ton score.</p>
+			</div>
+			<div class="quiz" id="quiz"></div>
+		</div>
+	</section>
+
+	<!-- ============ COMPARATEUR ============ -->
+	<section class="section section--tinted" id="comparateur">
+		<div class="container">
+			<div class="section__head reveal">
+				<span class="section__eyebrow">Face a face</span>
+				<h2>Compare deux edulcorants</h2>
+				<p>Sucre contre stevia&nbsp;? Xylitol contre aspartame&nbsp;? Choisis et compare d'un coup d'oeil.</p>
+			</div>
+			<div class="compare__pickers">
+				<select class="select" id="cmpA" aria-label="Premier edulcorant"></select>
+				<span class="versus">VS</span>
+				<select class="select" id="cmpB" aria-label="Deuxieme edulcorant"></select>
+			</div>
+			<div class="compare__grid" id="compare"></div>
+		</div>
+	</section>
+
+	<!-- ============ CARIES & SANTE ============ -->
+	<section class="section" id="sante">
+		<div class="container">
+			<div class="section__head reveal">
+				<span class="section__eyebrow">On demele le vrai du faux</span>
+				<h2>Caries &amp; sante : mythes vs realites</h2>
+				<p>Clique sur une carte pour reveler la reponse.</p>
+			</div>
+			<div class="myths" id="myths"></div>
+		</div>
+	</section>
+
+	<!-- ============ PRODUCTION ============ -->
+	<section class="section section--tinted" id="production">
+		<div class="container">
+			<div class="section__head reveal">
+				<span class="section__eyebrow">Dans les coulisses</span>
+				<h2>Comment c'est fabrique&nbsp;?</h2>
+				<p>Choisis un edulcorant et suis les etapes de sa fabrication.</p>
+			</div>
+			<div class="prod-tabs" id="prodTabs"></div>
+			<div class="flow" id="prodFlow"></div>
+		</div>
+	</section>
+
+	<!-- ============ FOOTER ============ -->
+	<footer class="footer">
+		<p><strong>🍬 Le monde des edulcorants</strong> — un projet pedagogique interactif.</p>
+		<p class="footer__disclaimer">Ce site a un but informatif et ne remplace pas l'avis d'un professionnel de sante. Les donnees (DJA, classifications) s'appuient sur les avis des agences sanitaires (EFSA, OMS) et peuvent evoluer.</p>
+	</footer>
+
+	<!-- ============ MODALE DE DETAIL ============ -->
+	<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+		<div class="modal__box" id="modalBox"></div>
+	</div>
+
+	<!-- ============ SCRIPTS (ordre important) ============ -->
+	<script src="js/data.js"></script>
+	<script src="js/cards.js"></script>
+	<script src="js/quiz.js"></script>
+	<script src="js/compare.js"></script>
+	<script src="js/main.js"></script>
+</body>
+</html>
